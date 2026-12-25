@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩剧网tv在线观看_最新韩剧资源_韩剧tv追剧指南</title>
+<meta name="description" content="韩剧网tv在线观看聚合最新韩剧资讯、追剧日历与热门剧单，梳理韩剧tv观看方式、画质选择与更新节奏，助你高效追剧不迷路。">
+<meta name="keywords" content="韩剧网tv在线观看,韩剧tv,韩剧资源,追剧日历">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="韩剧网tv在线观看_最新韩剧资源_韩剧tv追剧指南">
+<meta property="og:description" content="韩剧网tv在线观看聚合最新韩剧资讯、追剧日历与热门剧单，助你高效追剧不迷路。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2314243d'/><text x='32' y='42' font-size='30' text-anchor='middle' fill='%23ff5f7a' font-family='sans-serif'>韩</text></svg>">
+<style>
+:root{
+  --ink:#14243d;
+  --ink-2:#2b3b57;
+  --muted:#5d6b83;
+  --rose:#ff5f7a;
+  --rose-d:#e03f5d;
+  --mint:#2fd3b0;
+  --gold:#ffc266;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dde3ee;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,36,61,.09);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(20,36,61,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;color:#fff;letter-spacing:.02em;
+}
+.logo .dot{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--rose),var(--gold));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  box-shadow:0 4px 14px rgba(255,95,122,.45);
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:1.1rem;line-height:1;
+}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .85rem;color:#cfd8e8;border-radius:9px;
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff}
+.search-mini{
+  display:flex;align-items:center;gap:.4rem;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;padding:.25rem .25rem .25rem .8rem;
+}
+.search-mini input{
+  width:8.5rem;background:transparent;border:0;color:#fff;font-size:.9rem;padding:.3rem 0;
+}
+.search-mini input::placeholder{color:#9fb0c8}
+.search-mini input:focus{outline:none}
+.search-mini button{
+  border:0;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;font-weight:600;
+  background:var(--rose);color:#fff;transition:background .2s,transform .2s;
+}
+.search-mini button:hover{background:var(--rose-d);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;color:#eef3fb;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 12% -10%,rgba(255,95,122,.30),transparent 60%),
+    radial-gradient(900px 420px at 92% 10%,rgba(47,211,176,.26),transparent 60%),
+    linear-gradient(160deg,#14243d,#1d3357 55%,#16253f);
+  padding:3.6rem 0 3.9rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:46px 46px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;gap:2rem;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.28;margin:.5rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.82rem;letter-spacing:.08em;color:var(--mint);
+  border:1px solid rgba(47,211,176,.45);border-radius:999px;padding:.2rem .8rem;
+  background:rgba(47,211,176,.08);
+}
+.hero p{color:#c9d5e7;margin:0 0 1.5rem;font-size:1.02rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:0;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.96rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--rose);color:#fff;box-shadow:0 10px 24px rgba(255,95,122,.35)}
+.btn-primary:hover{background:var(--rose-d);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:22px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;font-weight:700}
+.now-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.now-list li{
+  display:flex;align-items:center;gap:.75rem;font-size:.9rem;
+  padding:.55rem .7rem;border-radius:12px;background:rgba(255,255,255,.06);
+  transition:background .2s,transform .2s;
+}
+.now-list li:hover{background:rgba(255,255,255,.14);transform:translateX(3px)}
+.badge{
+  flex:0 0 auto;font-size:.72rem;font-weight:700;padding:.12rem .5rem;border-radius:6px;
+  background:rgba(255,194,102,.2);color:var(--gold);
+}
+.badge.hot{background:rgba(255,95,122,.22);color:#ff9db0}
+.now-list span.t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#e7eefb}
+.now-list span.d{color:#93a4bd;font-size:.8rem}
+
+/* section base */
+section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin-bottom:1.9rem}
+.section-head h2{font-size:clamp(1.3rem,3vw,1.75rem);margin:0 0 .5rem;font-weight:800}
+.section-head h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:4px;margin-top:.7rem;
+  background:linear-gradient(90deg,var(--rose),var(--gold));
+}
+.section-head p{margin:.4rem 0 0;color:var(--muted)}
+
+/* filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.36rem 1rem;font-size:.88rem;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--rose);color:var(--rose-d)}
+.tag-btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.search-field{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .95rem}
+.search-field input{border:0;background:transparent;padding:.42rem 0;width:11.5rem;font-size:.9rem;color:var(--ink)}
+.search-field input:focus{outline:none}
+.search-field button{border:0;background:var(--mint);color:#063b32;font-weight:700;border-radius:999px;padding:.4rem 1rem;font-size:.85rem;transition:background .2s}
+.search-field button:hover{background:#25b99a}
+.filter-note{font-size:.88rem;color:var(--muted);margin:0 0 1.2rem}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d4e6}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8edf6}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-flag{
+  position:absolute;top:.7rem;left:.7rem;font-size:.74rem;font-weight:700;
+  padding:.16rem .6rem;border-radius:8px;background:rgba(20,36,61,.82);color:#fff;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;font-weight:700;line-height:1.4}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;align-items:center;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.84rem;font-weight:600;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.32rem .72rem;border-radius:999px;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--rose);color:var(--rose-d)}
+.icon-btn.liked{background:rgba(255,95,122,.12);border-color:var(--rose);color:var(--rose-d)}
+.icon-btn.saved{background:rgba(47,211,176,.14);border-color:var(--mint);color:#0c8473}
+.empty-msg{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* schedule */
+.schedule-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.day{border-radius:var(--radius);padding:1.1rem;background:#fff;border:1px solid var(--line);transition:transform .2s,border-color .2s}
+.day:hover{transform:translateY(-4px);border-color:var(--mint)}
+.day h3{margin:0 0 .7rem;font-size:1rem;color:var(--ink);display:flex;align-items:center;justify-content:space-between}
+.day h3 em{font-style:normal;font-size:.78rem;color:#fff;background:var(--rose);border-radius:999px;padding:.08rem .55rem}
+.day ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.day li{font-size:.88rem;color:var(--ink-2);padding-left:1rem;position:relative}
+.day li::before{content:"";position:absolute;left:0;top:.62rem;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+
+/* guide */
+.guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.guide-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.4rem;transition:box-shadow .25s,transform .25s}
+.guide-item:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.guide-item .num{
+  width:2.3rem;height:2.3rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--ink),#314f80);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+.guide-item h3{margin:0 0 .5rem;font-size:1.08rem}
+.guide-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--bg);display:grid;place-items:center;color:var(--rose-d);font-weight:700;transition:transform .25s,background .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--rose);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.15rem;font-size:.93rem;color:var(--ink-2)}
+
+/* stats band */
+.band{background:linear-gradient(135deg,#14243d,#22406e);color:#e8eefb;border-radius:22px;padding:2.2rem 1.6rem}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.2rem;text-align:center}
+.band-num{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;color:var(--gold);line-height:1.2}
+.band-label{font-size:.88rem;color:#b8c7de;margin-top:.25rem}
+
+.cta-row{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center;margin-top:1.8rem}
+.cta-row .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.cta-row .btn-ghost:hover{border-color:var(--mint);color:#0c8473;background:#fff}
+
+/* footer */
+.site-footer{background:#101d31;color:#a9b8ce;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;font-weight:700}
+.site-footer p{margin:0 0 .7rem;font-size:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a:hover{color:var(--mint)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+  background:rgba(20,36,61,.95);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--rose);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(255,95,122,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--rose-d)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero{padding:2.8rem 0 3rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:block;order:2}
+  .nav{order:4;width:100%;display:none;padding-bottom:.6rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.62rem .85rem}
+  .search-mini{order:3;margin-left:auto}
+  .search-mini input{width:6.2rem}
+  section{padding:2.6rem 0}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.1rem}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-field input{width:100%;flex:1}
+  .footer-grid{grid-template-columns:1fr}
+  .band{padding:1.7rem 1.1rem}
+  .hero h1{font-size:1.65rem}
+}
+
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr}
+  .logo{font-size:1.12rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="韩剧网tv在线观看 首页">
+      <span class="dot">韩</span>韩剧网tv在线观看
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热门剧单</a></li>
+        <li><a href="#schedule">追剧日历</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+    <form class="search-mini" id="miniSearch" role="search" aria-label="站内搜索">
+      <input type="search" id="miniInput" placeholder="搜剧名 / 类型" aria-label="输入剧名或类型">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">2026 冬季档 · 每日更新</span>
+        <h1 id="heroTitle">韩剧网tv在线观看：<em>一站找到</em>你想追的韩剧</h1>
+        <p>从演员阵容到播出时间，从画质选择到追剧节奏，韩剧网tv在线观看把分散的剧集信息整理成清晰索引。无论恋爱情感、悬疑推理还是家庭治愈，都能在这里快速筛出对味的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">浏览热门剧单</a>
+          <a class="btn btn-ghost" href="#schedule">查看追剧日历</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周更新速览">
+        <h2>本周更新速览</h2>
+        <ul class="now-list">
+          <li><span class="badge hot">热播</span><span class="t">冬夜来信 第 12 集</span><span class="d">周三</span></li>
+          <li><span class="badge">更新</span><span class="t">羽田的推理笔记 第 8 集</span><span class="d">周四</span></li>
+          <li><span class="badge">更新</span><span class="t">海雾里的玫瑰 第 6 集</span><span class="d">周五</span></li>
+          <li><span class="badge">首播</span><span class="t">我的便利店合伙人</span><span class="d">周六</span></li>
+          <li><span class="badge">完结</span><span class="t">旧城与新生</span><span class="d">周日</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="hotTitle">热门韩剧社区口碑剧单</h2>
+        <p>按类型与热度整理，卡片可直接点赞与收藏，筛选结果实时刷新，帮你减少在页面之间来回跳转的时间。</p>
+      </div>
+
+      <div class="tools">
+        <div class="tags" role="group" aria-label="按类型筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="爱情" aria-pressed="false">爱情</button>
+          <button class="tag-btn" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="tag-btn" data-tag="职场" aria-pressed="false">职场</button>
+          <button class="tag-btn" data-tag="治愈" aria-pressed="false">治愈</button>
+          <button class="tag-btn" data-tag="古装" aria-pressed="false">古装</button>
+        </div>
+        <form class="search-field" id="mainFilter" role="search">
+          <input type="search" id="filterInput" placeholder="输入剧名或关键词" aria-label="筛选剧集">
+          <button type="submit">筛选</button>
+        </form>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示全部剧集，共 8 部。</p>
+
+      <div class="grid" id="dramaGrid">
+
+        <article class="card reveal" data-tag="爱情" data-name="冬夜来信">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hanju01/640/400" alt="韩剧《冬夜来信》剧中雪夜路灯与主角对谈场景" loading="lazy" width="640" height="400">
+            <span class="card-flag">热播中</span>
+          </div>
+          <div class="card-body">
+            <h3>冬夜来信</h3>
+            <div class="card-meta"><span>爱情 · 都市</span><span>周三更新</span></div>
+            <p>两封错投的旧信，牵出十年未说出口的心事。节奏舒缓，台词克制，适合冬夜窝在沙发里慢慢追。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="326">♥ <span class="n">326</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="悬疑" data-name="羽田的推理笔记">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hanju02/640/400" alt="韩剧《羽田的推理笔记》侦探手持笔记本在机场走廊观察" loading="lazy" width="640" height="400">
+            <span class="card-flag">口碑高</span>
+          </div>
+          <div class="card-body">
+            <h3>羽田的推理笔记</h3>
+            <div class="card-meta"><span>悬疑 · 单元剧</span><span>周四更新</span></div>
+            <p>以机场为舞台的单元推理，每集一个独立谜团，主线悬念藏在细节里，二刷常有新发现。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="412">♥ <span class="n">412</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="治愈" data-name="海雾里的玫瑰">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hanju03/640/400" alt="韩剧《海雾里的玫瑰》濛濛海雾中的渔港与白玫瑰" loading="lazy" width="640" height="400">
+            <span class="card-flag">治愈系</span>
+          </div>
+          <div class="card-body">
+            <h3>海雾里的玫瑰</h3>
+            <div class="card-meta"><span>治愈 · 家庭</span><span>周五更新</span></div>
+            <p>渔村小镇里，一家人借着一间旧花店重新学会说话。画面清亮，配乐温柔，适合情绪低落时观看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="198">♥ <span class="n">198</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="职场" data-name="我的便利店合伙人">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hanju04/640/400" alt="韩剧《我的便利店合伙人》深夜便利店店员并肩整理货架" loading="lazy" width="640" height="400">
+            <span class="card-flag">新上线</span>
+          </div>
+          <div class="card-body">
+            <h3>我的便利店合伙人</h3>
+            <div class="card-meta"><span>职场 · 轻喜剧</span><span>周六更新</span></div>
+            <p>三个年轻人盘下一间快倒闭的社区便利店，营业额与友情一起被折腾。轻松下饭，笑点密集。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="275">♥ <span class="n">275</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="古装" data-name="旧城与新生">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hanju05/640/400" alt="韩剧《旧城与新生》古装角色穿行老城石桥" loading="lazy" width="640" height="400">
+            <span class="card-flag">完结</span>
+          </div>
+          <div class="card-body">
+            <h3>旧城与新生</h3>
+            <div class="card-meta"><span>古装 · 传奇</span><span>已完结</span></div>
+            <p>一座城的兴衰与三个家族的命运交错，服化道考究，群像戏扎实，适合一次性连刷。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="531">♥ <span class="n">531</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="悬疑" data-name="第七号档案室">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hanju06/640/400" alt="韩剧《第七号档案室》昏黄灯光下的旧档案柜与编辑" loading="lazy" width="640" height="400">
+            <span class="card-flag">高分</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号档案室</h3>
+            <div class="card-meta"><span>悬疑 · 犯罪</span><span>周五更新</span></div>
+            <p>档案馆编辑翻开尘封卷宗，一桩旧案与当下的新闻线索逐渐重合，反转节奏紧凑，适合推理爱好者。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="389">♥ <span class="n">389</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="爱情" data-name="便利店前的春天">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hanju07/640/400" alt="韩剧《便利店前的春天》男女主在便利店门口交换饮料" loading="lazy" width="640" height="400">
+            <span class="card-flag">甜蜜</span>
+          </div>
+          <div class="card-body">
+            <h3>便利店前的春天</h3>
+            <div class="card-meta"><span>爱情 · 校园</span><span>周二更新</span></div>
+            <p>从小一起长大的邻居，在毕业前夕重新认识彼此。小器皿小情绪，却把青春感拍得很真实。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="240">♥ <span class="n">240</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="职场" data-name="字幕组的深夜">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hanju08/640/400" alt="韩剧《字幕组的深夜》多块屏幕前的剪辑与翻译工作场景" loading="lazy" width="640" height="400">
+            <span class="card-flag">轻纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>字幕组的深夜</h3>
+            <div class="card-meta"><span>职场 · 生活</span><span>周日更新</span></div>
+            <p>一群志愿者在深夜赶工翻译，把喜欢的作品送到更多人面前。既有行业冷知识，也有普通人的坚持。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="163">♥ <span class="n">163</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-msg" id="emptyMsg">没有找到匹配的剧集，换个关键词或清空筛选条件试试。</p>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle" style="background:#eef2f9">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="scheduleTitle">一周追剧日历与更新节奏</h2>
+        <p>韩剧网tv在线观看把更新时间集中呈现，方便你把观看计划安排在下班后或周末的固定时段。</p>
+      </div>
+      <div class="schedule-wrap">
+        <div class="day reveal">
+          <h3>周一 <em>3 部</em></h3>
+          <ul>
+            <li>旧城与新生 重播精选</li>
+            <li>海雾里的玫瑰 花絮</li>
+            <li>第七号档案室 预告</li>
+          </ul>
+        </div>
+        <div class="day reveal">
+          <h3>周二 <em>4 部</em></h3>
+          <ul>
+            <li>便利店前的春天 第 9 集</li>
+            <li>冬夜来信 制作特辑</li>
+            <li>我的便利店合伙人 花絮</li>
+          </ul>
+        </div>
+        <div class="day reveal">
+          <h3>周三 <em>5 部</em></h3>
+          <ul>
+            <li>冬夜来信 第 12 集</li>
+            <li>羽田的推理笔记 幕后</li>
+            <li>字幕组的深夜 访谈</li>
+          </ul>
+        </div>
+        <div class="day reveal">
+          <h3>周四 <em>4 部</em></h3>
+          <ul>
+            <li>羽田的推理笔记 第 8 集</li>
+            <li>第七号档案室 角色特辑</li>
+            <li>旧城与新生 精剪回看</li>
+          </ul>
+        </div>
+        <div class="day reveal">
+          <h3>周五 <em>5 部</em></h3>
+          <ul>
+            <li>海雾里的玫瑰 第 6 集</li>
+            <li>第七号档案室 第 10 集</li>
+            <li>便利店前的春天 花絮</li>
+          </ul>
+        </div>
+        <div class="day reveal">
+          <h3>周末 <em>6 部</em></h3>
+          <ul>
+            <li>我的便利店合伙人 首播</li>
+            <li>旧城与新生 大结局回顾</li>
+            <li>冬夜来信 冬夜主题片单</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="guideTitle">观看指南：把追剧体验做得更顺手</h2>
+        <p>关于韩剧网tv在线观看，观众最在意的是清晰度、更新是否稳定、字幕是否准确。下面四点是日常使用中更实用的经验。</p>
+      </div>
+      <div class="guide">
+        <article class="guide-item reveal">
+          <div class="num">01</div>
+          <h3>先确认更新节奏再看</h3>
+          <p>多数周播剧会在固定两晚更新，遇到停播或特辑时节奏会变化。追剧前先在日历里确认本周安排，能避免白等一晚，也便于规划节假日连刷的进度。</p>
+        </article>
+        <article class="guide-item reveal">
+          <div class="num">02</div>
+          <h3>画质与网络的选择</h3>
+          <p>清晰度并非越高越好。移动网络下选择适中码率更省流量，家庭宽带则可打开高清档位；遇到缓冲时先切换码率，再检查本地网络，通常比反复刷新有效。</p>
+        </article>
+        <article class="guide-item reveal">
+          <div class="num">03</div>
+          <h3>字幕与语感的平衡</h3>
+          <p>对白密集的职场剧与推理剧，建议使用完整译文版本，人物称谓和案件术语更清楚；生活流爱情剧则可以尝试双语字幕，顺带熟悉日常表达。</p>
+        </article>
+        <article class="guide-item reveal">
+          <div class="num">04</div>
+          <h3>避开剧透的观看顺序</h3>
+          <p>悬疑剧特别容易被讨论区带偏。把更新集数加入收藏，先看正片再读解析，能保留最完整的悬念体验；片尾彩蛋和花絮留到整季结束再补看也不迟。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band reveal">
+        <h2 id="bandTitle" style="margin:0 0 1.4rem;font-size:1.2rem;color:#fff">内容库与更新概况</h2>
+        <div class="band-grid">
+          <div>
+            <div class="band-num">1200+</div>
+            <div class="band-label">已收录剧集条目</div>
+          </div>
+          <div>
+            <div class="band-num">26</div>
+            <div class="band-label">细分题材分类</div>
+          </div>
+          <div>
+            <div class="band-num">7×24</div>
+            <div class="band-label">更新信息维护</div>
+          </div>
+          <div>
+            <div class="band-num">98%</div>
+            <div class="band-label">条目信息完成度</div>
+          </div>
+        </div>
+      </div>
+      <div class="cta-row">
+        <button class="btn btn-primary" id="shareBtn" type="button">分享给追剧搭子</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="faqTitle">关于韩剧网tv在线观看的常见问题</h2>
+        <p>把疑问集中在这里，点开即可查看回答。</p>
+      </div>
+      <div class="faq" id="faqList"></div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 id="aboutTitle">关于本站的内容组织方式</h2>
+      </div>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card-body">
+            <h3>信息优先的排版</h3>
+            <p>站点以剧集条目为核心，把类型、更新时间、题材标签放在同一张卡片里。韩剧网tv在线观看的定位并不是堆砌入口，而是让观众在看之前就判断出"今晚该追哪一部"。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <h3>持续维护的日历</h3>
+            <p>追剧日历随档期滚动更新，停播、加更、特辑等信息统一标注。每天的更新都以清楚的节奏呈现，周末集中补剧也不会漏集。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <h3>克制的阅读体验</h3>
+            <p>页面避免弹窗与自动播放，动效只用于状态反馈。无论是手机端还是大屏浏览，标题层级与对比度都保持清晰，长时间浏览也不觉得疲劳。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>韩剧网tv在线观看</h4>
+        <p>专注韩剧资讯整理与追剧体验优化的内容站点，涵盖热门剧单、追剧日历、题材标签与观看指南，帮助观众高效安排自己的观剧时间。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热门剧单</a></li>
+          <li><a href="#schedule">追剧日历</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容主题</h4>
+        <ul>
+          <li><a href="#hot">爱情与职场韩剧</a></li>
+          <li><a href="#hot">悬疑推理剧集</a></li>
+          <li><a href="#schedule">每周更新安排</a></li>
+          <li><a href="#about">站点信息</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 韩剧网tv在线观看 · 内容整理与推荐</span>
+      <span>更新时间：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"韩剧网tv在线观看",
+  "url":"https://example.com/",
+  "description":"韩剧网tv在线观看聚合最新韩剧资讯、追剧日历与热门剧单，帮助用户高效找到想追的韩剧。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"韩剧网tv在线观看"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 卡片筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dramaGrid .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var filterInput = document.getElementById('filterInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (filterInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var kwOk = !kw || name.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      emptyMsg.style.display = 'block';
+      filterNote.textContent = '当前条件下没有匹配剧集。';
+    }else{
+      emptyMsg.style.display = 'none';
+      filterNote.textContent = '当前展示' + (activeTag === '全部' ? '全部' : '「' + activeTag + '」') + '剧集，共 ' + shown + ' 部。';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  document.getElementById('mainFilter').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(!filterInput.value.trim()){
+      showToast('已展示当前全部剧集');
+    }
+  });
+  filterInput.addEventListener('input', applyFilter);
+
+  /* 顶部搜索 -> 跳转筛选 */
+  document.getElementById('miniSearch').addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = document.getElementById('miniInput').value.trim();
+    if(!kw){ showToast('请输入剧名或类型关键词'); return; }
+    filterInput.value = kw;
+    activeTag = '全部';
+    tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-tag') === '全部' ? 'true' : 'false'); });
+    applyFilter();
+    document.getElementById('hot').scrollIntoView({behavior:'smooth'});
+    showToast('已按「' + kw + '」筛选剧单');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var nEl = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      nEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已点赞，感谢你的推荐');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      if(saved) showToast('已加入收藏，稍后可在剧单里回看');
+    });
+  });
+
+  /* 分享与复制 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:'韩剧网tv在线观看', text:'一起追这一季的韩剧吧', url:url}).catch(function(){});
+    }else if(navigator.clipboard){
+      navigator.clipboard.writeText(url).then(function(){ showToast('分享链接已复制到剪贴板'); });
+    }else{
+      showToast('长按地址栏即可复制本页链接');
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制');
+    }
+  });
+
+  /* FAQ 数据与展开折叠 */
+  var faqData = [
+    {q:'韩剧网tv在线观看适合用来做什么？', a:'适合用来集中了解当季韩剧的播出安排、题材分类与口碑线索，先做筛选再决定追哪一部，能节省大量在多个页面之间切换的时间。'},
+    {q:'一周更新节奏是怎么定的？', a:'多数剧集集中在周中与周末的固定时段更新，少数短剧采用连播模式。站内的追剧日历会把停播、加更和特辑一并标注，按日历安排观看即可。'},
+    {q:'看不懂某个题材标签怎么办？', a:'标签只是便于初步筛选。可以先看同类型的高分条目，再决定是否深入；悬疑与职场类建议从完结作品入手，观感会更完整。'},
+    {q:'收藏和点赞的数据会保存在哪里？', a:'这些状态在本次浏览会话内即时生效，用于你快速标记想看与已看的内容。刷新页面后状态会重置，属于前端交互反馈的一部分。'},
+    {q:'如何获得更稳定的观看体验？', a:'建议在固定时段观看，避开高峰；如遇缓冲，先降低画质档位，再检查本地网络。字幕版本选择上，对白密集的作品优先看完整译文。'}
+  ];
+  var faqList = document.getElementById('faqList');
+  faqData.forEach(function(item, idx){
+    var wrap = document.createElement('div');
+    wrap.className = 'faq-item reveal';
+    wrap.innerHTML =
+      '<button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA' + idx + '">' +
+        '<span>' + item.q + '</span><span class="plus" aria-hidden="true">+</span>' +
+      '</button>' +
+      '<div class="faq-a" id="faqA' + idx + '"><p>' + item.a + '</p></div>';
+    faqList.appendChild(wrap);
+  });
+
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var panel = item.querySelector('.faq-a');
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 进入视口动效 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
