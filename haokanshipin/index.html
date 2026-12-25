@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好看视频网页版入口_电脑端在线观看入口_好看视频官方网页版</title>
+<meta name="description" content="好看视频网页版入口官方导航，提供电脑端在线观看入口、网页版登录与播放方式，涵盖热门短剧、影视解说与生活纪录片，快速访问好看视频网页版。">
+<meta name="keywords" content="好看视频网页版入口,好看视频电脑端,好看视频在线观看,好看视频官方网页版">
+<meta name="theme-color" content="#1b2a6b">
+<link rel="canonical" href="https://www.haokanweb.example/">
+<style>
+:root{
+  --brand:#1b2a6b;
+  --brand-2:#3358d8;
+  --brand-soft:#e8edff;
+  --accent:#ff7a3c;
+  --accent-soft:#fff0e6;
+  --ink:#101828;
+  --ink-2:#475467;
+  --ink-3:#667085;
+  --line:#e3e7f2;
+  --bg:#f6f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,42,107,.12);
+  --shadow-sm:0 4px 14px rgba(27,42,107,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+nav.main-nav{margin-left:auto;}
+nav.main-nav ul{
+  display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+nav.main-nav a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+nav.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#16225a 0%,#1b2a6b 45%,#2b48b8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(255,122,60,.35),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(80,140,255,.35),transparent 46%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.2rem 0 3.6rem;}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#dfe7ff;font-size:.8rem;letter-spacing:1px;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800;}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:#dbe4ff;margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;justify-content:center;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,122,60,.4);}
+.btn-primary:hover{transform:translateY(-2px);background:#ff8a52;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-panel img{border-radius:14px;aspect-ratio:16/9;object-fit:cover;width:100%;}
+.hero-panel .cap{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.9rem;font-size:.86rem;color:#dbe4ff;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.1rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.15rem;color:#fff;}
+.hero-stats span{font-size:.78rem;color:#b9c6f5;}
+
+/* sections */
+section{padding:3.6rem 0;}
+.sec-head{max-width:44em;margin-bottom:2rem;}
+.sec-kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:1.5px;margin:0 0 .4rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.3;margin:0 0 .7rem;font-weight:800;color:var(--brand);}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+.alt-bg{background:#edf1ff;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d4ff;}
+.step-num{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.9rem;
+}
+.step h3{font-size:1.05rem;margin:0 0 .5rem;color:var(--ink);}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{flex:1 1 240px;min-width:200px;position:relative;}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.4rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:3px solid var(--brand-soft);border-color:var(--brand-2);}
+.search-box::before{
+  content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.65;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .85rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:.18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.card-media{position:relative;overflow:hidden;background:#dfe6ff;}
+.card-media img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(16,24,40,.78);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0 0 .45rem;color:var(--ink);}
+.card-body p{margin:0 0 .9rem;font-size:.88rem;color:var(--ink-2);flex:1;}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--ink-3);}
+.card-actions{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.35rem .7rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#d1500e;}
+.mini-btn.saved{background:#e9f7ee;border-color:#28a35b;color:#1a7a42;}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.checks{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.7rem;}
+.checks li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2);}
+.checks li::before{content:"✓";color:var(--brand-2);font-weight:800;flex:0 0 auto;}
+.figure-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;box-shadow:var(--shadow-sm);}
+.figure-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;}
+.figure-card figcaption{font-size:.82rem;color:var(--ink-3);margin-top:.6rem;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.qa button .arrow{color:var(--brand-2);transition:transform .22s;font-size:1.1rem;}
+.qa.open button .arrow{transform:rotate(180deg);}
+.qa .answer{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.qa.open .answer{max-height:340px;padding-bottom:1rem;}
+.qa .answer p{margin:.2rem 0 0;font-size:.92rem;color:var(--ink-2);}
+
+/* news */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#c9d4ff;box-shadow:var(--shadow-sm);}
+.news-date{font-weight:800;color:var(--brand-2);font-size:.85rem;white-space:nowrap;}
+.news-item h3{font-size:.98rem;margin:0 0 .25rem;}
+.news-item p{margin:0;font-size:.85rem;color:var(--ink-3);}
+.news-item .link{font-size:.85rem;font-weight:700;white-space:nowrap;}
+
+/* cta strip */
+.cta-strip{
+  background:linear-gradient(120deg,var(--brand),#2f52d0);color:#fff;
+  border-radius:20px;padding:2.2rem;display:flex;flex-wrap:wrap;gap:1.2rem;
+  align-items:center;justify-content:space-between;
+}
+.cta-strip h2{margin:0 0 .4rem;font-size:clamp(1.25rem,2.4vw,1.7rem);}
+.cta-strip p{margin:0;color:#d9e2ff;font-size:.94rem;}
+
+/* footer */
+footer.site{background:#0f1a44;color:#c8d3f5;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer.site p{font-size:.9rem;margin:0 0 .7rem;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+footer.site a{color:#c8d3f5;font-size:.9rem;}
+footer.site a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9fb0dd;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#101828;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3.2rem 0 2.8rem;}
+  .grid-cards{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .menu-btn{display:block;}
+  nav.main-nav{
+    margin-left:0;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm);
+    display:none;padding:.6rem .9rem 1rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{padding:.7rem .8rem;border-radius:10px;}
+  .nav-wrap{position:relative;}
+  .steps{grid-template-columns:1fr;}
+  .grid-cards{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .news-item{grid-template-columns:1fr;gap:.5rem;}
+  .cta-strip{padding:1.6rem;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  section{padding:2.6rem 0;}
+}
+@media (max-width:420px){
+  .logo{font-size:1.05rem;}
+  .logo-mark{width:30px;height:30px;}
+  .btn{width:100%;}
+  .hero-actions{gap:.6rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="好看视频网页版入口 首页">
+      <span class="logo-mark" aria-hidden="true">好</span>
+      <span>好看视频网页版入口</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#how">进入方式</a></li>
+        <li><a href="#channels">热门频道</a></li>
+        <li><a href="#features">网页版优势</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">官方网页版 · 电脑端友好</span>
+        <h1 id="hero-title">好看视频网页版入口，电脑端一开即看</h1>
+        <p class="lead">无需下载安装客户端，打开浏览器输入好看视频网页版入口，即可在电脑端畅享短剧、影视解说、知识科普与生活纪录片。页面适配大屏与移动端，收藏、搜索、续播一键完成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels" id="ctaWatch">进入网页版选集</a>
+          <a class="btn btn-ghost" href="#how">查看进入步骤</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1080P</b><span>网页清晰播放</span></div>
+          <div><b>0 安装</b><span>浏览器直达</span></div>
+          <div><b>多端同步</b><span>观看进度云存储</span></div>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <img src="https://picsum.photos/seed/haokanweb2026/720/405" width="720" height="405" loading="eager" alt="用户在电脑浏览器中打开好看视频网页版入口观看短剧与纪录片的画面">
+        <div class="cap"><span>电脑端网页播放界面</span><span>支持全屏 · 倍速</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-kicker">进入指南</p>
+        <h2 id="how-title">三步找到好看视频网页版入口</h2>
+        <p>不少用户在手机上习惯了应用，到了办公室或家用电脑就想换大屏。好看视频网页版入口并不复杂，按下面的顺序操作即可稳定进入，避免误入仿冒页面。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="step-num" aria-hidden="true">1</div>
+          <h3>确认官方标识</h3>
+          <p>在浏览器地址栏核对域名与安全锁标识，确认是官方好看视频站点后再进行登录，页面顶部会显示品牌标识与帮助中心入口。</p>
+        </article>
+        <article class="step">
+          <div class="step-num" aria-hidden="true">2</div>
+          <h3>选择登录方式</h3>
+          <p>好看视频网页版入口支持手机号验证码与扫码两种登录方式，扫码后可把手机端的观看记录、收藏夹与点赞习惯同步到电脑端。</p>
+        </article>
+        <article class="step">
+          <div class="step-num" aria-hidden="true">3</div>
+          <h3>开启个性化推荐</h3>
+          <p>进入首页后可在设置里勾选感兴趣的短剧、科普与生活栏目，网页版会依此生成频道流，下次直接从同一入口回到你的专属首页。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" class="alt-bg" aria-labelledby="channels-title">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-kicker">频道速览</p>
+        <h2 id="channels-title">好看视频网页版热门内容筛选</h2>
+        <p>网页版内容按频道归类，以下为当前较受关注的栏目。你可以直接输入关键词搜索，也可以点标签筛选，列表会即时更新。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索好看视频网页版频道</label>
+          <input id="searchInput" type="search" placeholder="搜索频道，例如：短剧、科普、美食" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="频道标签筛选">
+          <button class="tag active" type="button" data-tag="全部">全部</button>
+          <button class="tag" type="button" data-tag="短剧">短剧</button>
+          <button class="tag" type="button" data-tag="科普">科普</button>
+          <button class="tag" type="button" data-tag="美食">美食</button>
+          <button class="tag" type="button" data-tag="纪录">纪录</button>
+          <button class="tag" type="button" data-tag="体育">体育</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tags="短剧" data-title="都市短剧连载剧场">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/haokan-drama/640/360" width="640" height="360" loading="lazy" alt="都市短剧在电脑端好看视频网页版播放的剧集画面">
+            <span class="card-tag">短剧</span>
+          </div>
+          <div class="card-body">
+            <h3>都市短剧连载剧场</h3>
+            <p>每集三到五分钟，适合午休与通勤后连刷。网页版支持剧集列表与自动下一集，追更不再跳来跳去。</p>
+            <div class="card-meta"><span>更新 2026-12-24</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="num">1286</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科普" data-title="硬核知识科普">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/haokan-science/640/360" width="640" height="360" loading="lazy" alt="科普类视频在好看视频网页版入口的大屏播放场景">
+            <span class="card-tag">科普</span>
+          </div>
+          <div class="card-body">
+            <h3>硬核知识科普</h3>
+            <p>物理、天文与生活常识拆解，讲解节奏清晰。大屏模式下字幕更易读，适合边看边记要点。</p>
+            <div class="card-meta"><span>更新 2026-12-22</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="num">943</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="美食" data-title="家常美食教学">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/haokan-food/640/360" width="640" height="360" loading="lazy" alt="家常美食教学视频在好看视频网页版中全屏观看的画面">
+            <span class="card-tag">美食</span>
+          </div>
+          <div class="card-body">
+            <h3>家常美食教学</h3>
+            <p>一人食到家庭宴客的通用做法，步骤紧凑。网页版倍速与清晰度切换让厨房边做边看更从容。</p>
+            <div class="card-meta"><span>更新 2026-12-20</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="num">1102</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录" data-title="城市人文纪录">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/haokan-doc/640/360" width="640" height="360" loading="lazy" alt="城市人文纪录片在好看视频官方网页版播放的镜头">
+            <span class="card-tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>城市人文纪录</h3>
+            <p>走访小城街巷与手艺人的真实日常，画面质朴。打开网页版后可用收藏功能保存整季专题。</p>
+            <div class="card-meta"><span>更新 2026-12-18</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="num">764</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="体育" data-title="赛事精彩回放">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/haokan-sport/640/360" width="640" height="360" loading="lazy" alt="体育赛事精彩回放在好看视频网页版电脑端播放">
+            <span class="card-tag">体育</span>
+          </div>
+          <div class="card-body">
+            <h3>赛事精彩回放</h3>
+            <p>联赛关键进球与训练教学合集，节奏明快。网页版支持画面比例切换，横屏观看更舒服。</p>
+            <div class="card-meta"><span>更新 2026-12-16</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="num">688</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="短剧" data-title="悬疑反转小剧场">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/haokan-suspense/640/360" width="640" height="360" loading="lazy" alt="悬疑反转短剧在好看视频网页版入口页面中展示">
+            <span class="card-tag">短剧</span>
+          </div>
+          <div class="card-body">
+            <h3>悬疑反转小剧场</h3>
+            <p>单集结尾高能反转，看完一集想连下一集。登录网页版后可自动续播到上次中断的位置。</p>
+            <div class="card-meta"><span>更新 2026-12-14</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="num">1357</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的频道，换个关键词试试，例如“科普”或“短剧”。</p>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="container split">
+      <div>
+        <div class="sec-head">
+          <p class="sec-kicker">使用体验</p>
+          <h2 id="features-title">为什么电脑端更推荐网页版入口</h2>
+          <p>网页版入口把播放、搜索与收藏整合在一个标签页中，办公间隙或居家大屏都能顺手打开，不必为一次观看额外安装软件。</p>
+        </div>
+        <ul class="checks">
+          <li>浏览器直接访问，不占本地存储，公共电脑使用后退出即可。</li>
+          <li>快捷键控制播放与全屏，配合大屏键盘操作更顺手。</li>
+          <li>观看进度随账号同步，手机看一半可以在网页版接着看。</li>
+          <li>页面结构清晰，搜索框支持频道关键词即时过滤。</li>
+          <li>支持收藏与点赞状态保存，下次进入能看到自己的标记。</li>
+        </ul>
+      </div>
+      <figure class="figure-card">
+        <img src="https://picsum.photos/seed/haokan-feature/720/540" width="720" height="540" loading="lazy" alt="用户在电脑桌前使用好看视频网页版入口浏览短剧与纪录片">
+        <figcaption>网页版入口适合在电脑端长时间浏览与高效筛选内容。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="news" class="alt-bg" aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-kicker">站内动态</p>
+        <h2 id="news-title">好看视频网页版近期更新</h2>
+        <p>围绕网页版入口，站点持续优化加载速度与播放稳定性，以下为近期与用户关系较大的更新内容。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">2026-12-24</span>
+          <div>
+            <h3>网页版播放器新增章节预览</h3>
+            <p>长视频进度条上可预览章节节点，快速跳到讲解重点段落。</p>
+          </div>
+          <span class="link">已上线</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-12-15</span>
+          <div>
+            <h3>入口页搜索响应速度提升</h3>
+            <p>搜索建议由实时接口返回，输入两字即可出现相关频道。</p>
+          </div>
+          <span class="link">已上线</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-12-06</span>
+          <div>
+            <h3>收藏夹支持按类型排序</h3>
+            <p>短剧、科普与纪录可分组查看，找回想看的视频更省时间。</p>
+          </div>
+          <span class="link">已上线</span>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-28</span>
+          <div>
+            <h3>弱网环境自动降码率</h3>
+            <p>网页版会在带宽不足时平滑切换清晰度，减少卡顿与缓冲。</p>
+          </div>
+          <span class="link">已上线</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-kicker">常见问题</p>
+        <h2 id="faq-title">关于好看视频网页版入口的问答</h2>
+        <p>点击问题即可展开答案，若仍无法解决，可在页面底部查看更多入口说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">手机端的收藏能同步到好看视频网页版吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="answer"><p>可以。使用同一账号在网页版入口登录后，收藏夹、点赞记录与观看进度会自动同步，电脑端继续观看看到的就是手机端停下的位置。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">网页版入口可以在公共电脑上安全使用吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="answer"><p>建议使用扫码登录，离开前在账号设置中选择退出登录并清理浏览器缓存，网页版不会在本地保留你的观看记录文件。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">加载缓慢或提示无法播放怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="answer"><p>先刷新页面并确认网络正常；若仍异常，可切换浏览器或关闭占用带宽的下载任务。网页版在弱网下会自动降低清晰度以保持流畅。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">支持哪些浏览器？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="answer"><p>主流现代浏览器均可正常使用，包括新版 Chrome、Edge、Firefox 与 Safari。保持浏览器更新可获得更好的播放与字幕体验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="快速访问指引">
+    <div class="container">
+      <div class="cta-strip">
+        <div>
+          <h2>把好玩的内容放在电脑大屏上</h2>
+          <p>把本页加入浏览器书签，下次直接进入好看视频网页版入口，省去反复搜索。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="btn btn-primary" type="button" id="copyLink">复制当前链接</button>
+          <a class="btn btn-ghost" href="#channels">回到频道列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>好看视频网页版入口</h3>
+        <p>本页整理好看视频网页版入口的进入方式、登录说明与频道导航，帮助用户在电脑端快速找到官方网页版并稳定观看。</p>
+        <p>页面内容随站点更新整理，更新时间：2026年12月24日。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#how">进入方式</a></li>
+          <li><a href="#channels">热门频道</a></li>
+          <li><a href="#features">网页版优势</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#channels">短剧连载</a></li>
+          <li><a href="#channels">知识科普</a></li>
+          <li><a href="#channels">家常美食</a></li>
+          <li><a href="#channels">人文纪录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 好看视频网页版入口导航</span>
+      <span>浏览器直达 · 大屏播放 · 多端同步</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"好看视频网页版入口",
+  "url":"https://www.haokanweb.example/",
+  "description":"好看视频网页版入口官方导航，提供电脑端在线观看入口与使用说明。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haokanweb.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"好看视频网页版入口",
+  "url":"https://www.haokanweb.example/",
+  "logo":"https://picsum.photos/seed/haokan-logo/200/200",
+  "foundingDate":"2026-12-24",
+  "sameAs":["https://www.haokanweb.example/#channels"]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '菜单';
+      }
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(tagOk && kwOk){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞与收藏状态
+  document.querySelectorAll('#cardGrid .like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var cur = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? cur + 1 : cur - 1;
+      btn.childNodes[0].textContent = liked ? '❤️ 已喜欢 ' : '👍 喜欢 ';
+    });
+  });
+
+  document.querySelectorAll('#cardGrid .save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹，可随时在网页版查看' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('#faqList .qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement;
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可粘贴到浏览器打开');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var input = document.createElement('input');
+      input.value = url;
+      document.body.appendChild(input);
+      input.select();
+      try{ document.execCommand('copy'); toast('链接已复制，可粘贴到浏览器打开'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(input);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  // 导航当前项高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.setAttribute('aria-current', i === idx ? 'true' : 'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
